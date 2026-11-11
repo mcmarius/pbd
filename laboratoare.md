@@ -1091,7 +1091,7 @@ de implementat procedural decât declarativ.
         LOOP
             FETCH crs
             INTO ang;
-            EXIT WHEN c%NOTFOUND;
+            EXIT WHEN crs%NOTFOUND;
             DBMS_OUTPUT.PUT_LINE(
                 'nume: ' || ang.nume || ' ' ||
                 'zi: ' || ang.zi
